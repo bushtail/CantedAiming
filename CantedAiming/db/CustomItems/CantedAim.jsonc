@@ -1,0 +1,98 @@
+﻿{
+  "69069986473b8fd5e80545f3": {
+    "itemTplToClone": "58491f3324597764bc48fa02",
+    "parentId": "55818ad54bdc2ddc698b4569",
+    "handbookParentId": "5b5f742686f774093e6cb4ff",
+    "overrideProperties": {
+      "ConflictingItems": [
+        "5649a2464bdc2d91118b45a8",
+        "69069986473b8fd5e80545f3"
+      ],
+      "EffectiveDistance": 0,
+      "Ergonomics": 2,
+      "Weight": 0.0,
+      "Slots": [
+        {
+          "_id": "6906998c473b8fd5e80545f4",
+          "_mergeSlotWithChildren": true,
+          "_name": "mod_scope",
+          "_parent": "69069986473b8fd5e80545f3",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [ /** We populate this later */ ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Bushtail's Canted Aim",
+        "shortName": "BCAim",
+        "description": "You can attach scopes to this to get canted aim without requiring a backup sight mount."
+      }
+    },
+    "fleaPriceRoubles": 1,
+    "handbookPriceRoubles": 1,
+    "addtoInventorySlots": [],
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_scope",
+      "mod_scope_000",
+      "mod_scope_001"
+    ],
+    "addtoTraders": true,
+    "traders": {
+      "PRAPOR": {
+        "69069986473b8fd5e80545f3": {
+          "barterSettings": {
+            "loyalLevel": 1,
+            "unlimitedCount": false,
+            "stackObjectsCount": 1,
+            "buyRestrictionMax": 3
+          },
+          "barters": [
+            {
+              "count": 1,
+              "_tpl": "5449016a4bdc2d6f028b456f",
+              "onlyFunctional": false,
+              "sptQuestLocked": false
+            }
+          ]
+        }
+      }
+    },
+    "addtoBots": true,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "weapon_box",
+        "probability": 10
+      }
+    ],
+    "masteries": false,
+    "masterySections": null,
+    "addWeaponPreset": false,
+    "weaponPresets": null,
+    "addtoHallOfFame": false,
+    "hallOfFameSlots": null,
+    "addtoSpecialSlots": false,
+    "addtoGeneratorAsFuel": false,
+    "generatorFuelSlotStages": null,
+    "addtoHideoutPosterSlots": false,
+    "addPosterToMaps": false,
+    "posterSpawnProbability": null,
+    "addtoStatuetteSlots": false,
+    "addCaliberToAllCloneLocations": false,
+    "addtoStaticAmmo": false,
+    "staticAmmoProbability": null,
+    "addtoEmptyPropSlots": false,
+    "emptyPropSlot": null,
+    "addtoSecureFilters": false
+  }
+}
