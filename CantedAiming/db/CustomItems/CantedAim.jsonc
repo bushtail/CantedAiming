@@ -4,6 +4,10 @@
     "parentId": "55818ad54bdc2ddc698b4569",
     "handbookParentId": "5b5f742686f774093e6cb4ff",
     "overrideProperties": {
+      "Prefab": {
+        "path": "mount_canted_aim.bundle",
+        "rcid": ""
+      },
       "ConflictingItems": [
         "5649a2464bdc2d91118b45a8",
         "69069986473b8fd5e80545f3"
