@@ -72,7 +72,7 @@
       }
     },
     "addtoBots": true,
-    "addtoStaticLootContainers": true,
+    "addtoStaticLootContainers": false,
     "staticLootContainers": [
       {
         "containerName": "weapon_box",
