@@ -8,7 +8,7 @@ namespace CantedAiming;
 [Injectable(TypePriority = OnLoadOrder.TraderRegistration - 2), UsedImplicitly]
 public class CantedAiming(WTTServerCommonLib.WTTServerCommonLib wttServerCommonLib) : IOnLoad
 {
-    public async Task OnLoad()
+    public async Task OnLoadAsync(CancellationToken ct)
     {
         await wttServerCommonLib
             .CustomItemServiceExtended

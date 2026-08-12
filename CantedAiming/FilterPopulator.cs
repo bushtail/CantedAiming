@@ -2,16 +2,17 @@
 using SPTarkov.DI.Annotations;
 using SPTarkov.Server.Core.DI;
 using SPTarkov.Server.Core.Models.Common;
-using SPTarkov.Server.Core.Services;
+using SPTarkov.Server.Core.Models.Enums;
+using SPTarkov.Server.Core.Models.Spt.Tables;
 
 namespace CantedAiming;
 
 [Injectable(TypePriority = OnLoadOrder.TraderRegistration - 1), UsedImplicitly]
-public class FilterPopulator(DatabaseService databaseService) : IOnLoad
+public class FilterPopulator(TemplateTable templateTable) : IOnLoad
 {
-    public Task OnLoad()
+    public Task OnLoadAsync(CancellationToken ct)
     {
-        var itemsDb = databaseService.GetTables().Templates.Items;
+        var itemsDb = templateTable.Items;
         HashSet<MongoId>? filters = null;
         if (itemsDb.TryGetValue(ItemTpl.RECEIVER_M4A1_556X45_UPPER, out var upper))
         {
