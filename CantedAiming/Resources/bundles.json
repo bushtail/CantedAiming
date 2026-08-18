@@ -2,7 +2,11 @@
     "manifest": [
         {
             "key": "mount_canted_aim.bundle",
-            "dependencyKeys": []
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle"
+            ]
         }
     ]
 }
